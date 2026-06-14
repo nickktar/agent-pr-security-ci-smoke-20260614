@@ -1,0 +1,10 @@
+{
+  "name": "agent-pr-security-ci-smoke-20260614",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node src/index.js"
+  },
+  "dependencies": {}
+}
